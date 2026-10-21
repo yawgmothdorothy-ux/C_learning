@@ -1,0 +1,9 @@
+#include "math_utils.h"
+
+int max_value(int a,int b){
+    if(a>b){
+        return a;
+    }else{
+        return b;
+    }
+}

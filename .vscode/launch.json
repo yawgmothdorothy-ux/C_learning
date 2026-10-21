@@ -2,6 +2,42 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "运行 OpenCV 练习（CMake）",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/opencv_practice/build/red_cup",
+            "args": [],
+            "cwd": "${workspaceFolder}/opencv_practice",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "构建 OpenCV 练习（CMake）"
+        },
+        {
+            "name": "运行轮廓完整演示（多窗口）",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/opencv_practice/build/opencv_test",
+            "args": [],
+            "cwd": "${workspaceFolder}/opencv_practice",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "构建 OpenCV 练习（CMake）"
+        },
+        {
+            "name": "运行当前 C++ 文件",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "编译当前 C++ 文件"
+        },
+        {
             "name": "调试班级成绩分析",
             "type": "cppdbg",
             "request": "launch",

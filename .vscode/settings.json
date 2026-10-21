@@ -4,6 +4,12 @@
     "code-runner.runInTerminal": true,
     "code-runner.saveFileBeforeRun": true,
     "code-runner.executorMap": {
-        "c": "cd \"$dir\" && gcc -std=c11 -Wall -Wextra -g \"$fileName\" -o \"$fileNameWithoutExt\" -lm && \"$dir$fileNameWithoutExt\""
-    }
+        "c": "cd \"$dir\" && gcc -std=c11 -Wall -Wextra -g \"$fileName\" -o \"$fileNameWithoutExt\" -lm && \"$dir$fileNameWithoutExt\"",
+        "cpp": "cd \"$dir\" && g++ -std=c++17 -Wall -Wextra -g \"$fileName\" -o \"$fileNameWithoutExt\" && \"./$fileNameWithoutExt\""
+    },
+    "cmake.sourceDirectory": "${workspaceFolder}/cmake_practice",
+    "C_Cpp.default.compileCommands": [
+        "${workspaceFolder}/opencv_practice/build/compile_commands.json",
+        "${workspaceFolder}/cmake_practice/build/compile_commands.json"
+    ]
 }

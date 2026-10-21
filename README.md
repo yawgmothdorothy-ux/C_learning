@@ -1,4 +1,4 @@
-# C_learning · C 语言学习记录
+# C_learning · C/C++ 学习记录
 
 按练习内容、题目来源和项目版本整理。普通目录统一采用 `English_中文` 命名；源码保留原文件名，方便对照题号和学习过程。
 
@@ -11,6 +11,8 @@
 | [StudentScores_学生成绩](StudentScores_学生成绩/README.md) | 单文件成绩统计、班级成绩分析项目 |
 | [PTA_习题集](PTA_习题集/README.md) | 按循环、条件、字符、数组、模拟、枚举和贪心分类的 26 个练习 |
 | [Luogu_洛谷练习](Luogu_洛谷练习/README.md) | 归并排序、数字三角形、数组倒序、约瑟夫问题及图解笔记 |
+| [cmake_practice](cmake_practice/README.md) | CMake、多文件、静态库与增量构建实验 |
+| [opencv_practice](opencv_practice/README.md) | OpenCV 轮廓提取、HSV 红杯识别、结果图片与学习复盘 |
 
 ```text
 C_learning/
@@ -67,3 +69,9 @@ C_learning/
 今天用归并排序解决冒泡排序超时，整理了带程序流程图的图解笔记；数字三角形 DP 统一了从 1 开始的下标，并修正初始化和边界。约瑟夫问题经过多次死循环排查后通过提交，重点理解了位置移动、有效报数、淘汰和剩余人数各自的更新时机。
 
 详细记录见 [今日学习索引](Luogu_洛谷练习/README.md) 和 [约瑟夫错题笔记](Luogu_洛谷练习/Josephus_约瑟夫问题/README.md)。
+
+## 2026-10-21：CMake 与 OpenCV 课前练习
+
+完成 CMake 配置与构建、多文件静态库、头文件依赖和增量构建实验；使用 OpenCV 完成杯子轮廓提取，以及 HSV 红色筛选、闭运算与红框绘制，结果图片已保存。
+
+详见 [CMake 练习](cmake_practice/README.md)、[OpenCV 作业与结果](opencv_practice/README.md) 和 [学习复盘](opencv_practice/学习复盘_2026-10-21.md)。开运算、多图片验证和提交视频仍待后续完成，今晚未进入 Shell 阶段。

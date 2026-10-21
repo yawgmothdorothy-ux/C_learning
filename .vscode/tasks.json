@@ -2,6 +2,29 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "编译当前 C/C++ 文件",
+            "type": "process",
+            "command": "/bin/bash",
+            "args": [
+                "-c",
+                "case \"$1\" in *.c) compiler=/usr/bin/gcc; standard=c11 ;; *.cpp|*.cc|*.cxx|*.C) compiler=/usr/bin/g++; standard=c++17 ;; *) printf \"请先打开 C 或 C++ 源文件\\n\" >&2; exit 1 ;; esac; exec \"$compiler\" \"-std=$standard\" -Wall -Wextra -g \"$1\" -o \"$2\" -lm",
+                "build-current",
+                "${file}",
+                "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "detail": "根据当前源文件后缀选择 GCC 或 G++。"
+        },
+        {
             "type": "cppbuild",
             "label": "编译当前 C 文件",
             "command": "/usr/bin/gcc",
@@ -23,7 +46,7 @@
             ],
             "group": {
                 "kind": "build",
-                "isDefault": true
+                "isDefault": false
             },
             "detail": "编译当前打开的单文件 C 练习。"
         },
@@ -128,6 +151,63 @@
                 "isDefault": false
             },
             "detail": "编译班级成绩分析的两个源文件。"
+        },
+        {
+            "type": "cppbuild",
+            "label": "编译当前 C++ 文件",
+            "command": "/usr/bin/g++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            }
+        },
+        {
+            "label": "配置 OpenCV 练习（CMake）",
+            "type": "process",
+            "command": "/usr/bin/cmake",
+            "args": [
+                "-S",
+                "${workspaceFolder}/opencv_practice",
+                "-B",
+                "${workspaceFolder}/opencv_practice/build",
+                "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "构建 OpenCV 练习（CMake）",
+            "type": "process",
+            "command": "/usr/bin/cmake",
+            "args": [
+                "--build",
+                "${workspaceFolder}/opencv_practice/build"
+            ],
+            "dependsOn": [
+                "配置 OpenCV 练习（CMake）"
+            ],
+            "dependsOrder": "sequence",
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
         }
     ]
 }
