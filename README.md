@@ -75,3 +75,9 @@ C_learning/
 完成 CMake 配置与构建、多文件静态库、头文件依赖和增量构建实验；使用 OpenCV 完成杯子轮廓提取，以及 HSV 红色筛选、闭运算与红框绘制，结果图片已保存。
 
 详见 [CMake 练习](cmake_practice/README.md)、[OpenCV 作业与结果](opencv_practice/README.md) 和 [学习复盘](opencv_practice/学习复盘_2026-10-21.md)。开运算、多图片验证和提交视频仍待后续完成，今晚未进入 Shell 阶段。
+
+## 2026-10-26：OpenCV 复习与多目标框选
+
+手动新增 CMake 目标和 VS Code 启动项，定位文件名大小写、缺少 main、相对路径与画框循环下标问题；从单红杯复习到四红杯分别画框，并将最大轮廓突出为蓝色。整理了 HSV 色值表和实际五条轮廓的面积记录，同时保留边界处理待办。
+
+详见 [本晚学习与调试复盘](opencv_practice/学习复盘_2026-10-26.md)、[HSV 阈值参考表](opencv_practice/docs/HSV阈值参考.md) 和 [多目标结果](opencv_practice/docs/figures/red_cup_retest_2026-10-26_result.png)。

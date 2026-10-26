@@ -14,3 +14,7 @@ target_link_libraries(opencv_test PRIVATE ${OpenCV_LIBS})
 add_executable(red_cup red_cup.cpp)
 target_include_directories(red_cup PRIVATE ${OpenCV_INCLUDE_DIRS})
 target_link_libraries(red_cup PRIVATE ${OpenCV_LIBS})
+
+add_executable(red_cup_retest red_cup_retest.cpp)
+target_include_directories(red_cup_retest PRIVATE ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(red_cup_retest PRIVATE ${OpenCV_LIBS})

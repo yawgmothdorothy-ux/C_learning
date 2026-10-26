@@ -91,6 +91,18 @@
             "externalConsole": false,
             "MIMode": "gdb",
             "preLaunchTask": "编译最大子数组"
+        },
+        {
+            "name": "运行红杯复习程序",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/opencv_practice/build/red_cup_retest",
+            "args": [],
+            "cwd": "${workspaceFolder}/opencv_practice",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "构建 OpenCV 练习（CMake）"
         }
     ]
 }
